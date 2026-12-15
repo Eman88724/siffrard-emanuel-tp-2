@@ -1,0 +1,14 @@
+body{
+    @import url('https://fonts.googleapis.com/css2?family=Henny+Penny&display=swap');
+  font-family: "Henny Penny", system-ui;
+ text-align: center;
+ background-image: url(../assets/img/Gemini_Generated_Image_69kvbw69kvbw69kv.jpeg);
+ background-size: cover;
+
+  h1{
+    color: rgb(72, 255, 31);
+   }
+    p{
+    color: gold; 
+   }
+}
